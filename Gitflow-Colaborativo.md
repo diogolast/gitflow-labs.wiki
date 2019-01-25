@@ -1,10 +1,10 @@
-# gitflow-labs
+Esse tutorial foi baseado em um workflow que utiliza integração continua para o deploy via tags.
 
-1. Criar uma feature e deixar aberta enquanto não finalizar todos os testes.
+1. O primeiro passo é criar uma feature e deixa-lá aberta enquanto não finalizar todos os testes.
 ``` 
 git flow feature start funcao_1
 ```
-2. Quando for testar online, commitar as modificações e criar tag dentro da feature. Como cada "rc" poderá conter funções diferentes, se faz necessário explicitar no comentário qual feature você está trabalhando.
+2. Quando for testar online, dê um commit nas modificações e crie tag. Como cada "rc" poderá conter funções diferentes, se faz necessário explicitar no comentário qual feature você está trabalhando.
 ```
  git add .
  git commit -m "funcao 1"

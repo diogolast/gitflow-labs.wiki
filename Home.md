@@ -1,5 +1,8 @@
 Esse tutorial foi baseado em um workflow que utiliza integração continua para o deploy via tags.
 
+Para seguir os passos abaixo é necessário instalar e configurar o [gitflow](https://github.com/nvie/gitflow). 
+
+
 1. O primeiro passo é criar uma feature e deixa-lá aberta enquanto não finalizar todos os testes.
 ``` 
 git flow feature start funcao_1
